@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Пиксел Арт Студио – Учионица без зидова",
+  "short_name": "Пиксел Арт",
+  "description": "Обоји квадратиће и направи своје уметничко дело!",
+  "lang": "sr-Cyrl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#cdeeff",
+  "theme_color": "#bfe6ff",
+  "categories": ["education", "kids"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
